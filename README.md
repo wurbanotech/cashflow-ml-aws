@@ -1,7 +1,7 @@
-﻿# Cashflow ML + AWS — Wurbano
+﻿Cashflow ML + AWS
 
-Projeto de Previsão Dinâmica de Fluxo de Caixa & Otimização de Capital de Giro (ML + AWS).
+- Previsão Dinâmica de Fluxo de Caixa e Otimização de Capital de Giro com ML + AWS
 
-**Autor:** Wallace Urbano ([@wurbanotech](https://github.com/wurbanotech))  
-**Site:** https://wurbano.com  
-**Portfólio (será publicado no Dia 5):** https://wurbano.com/portfolio
+Autor: Wallace Urbano ([@wurbanotech](https://github.com/wurbanotech))  
+Site: wurbano.com  
+Portfólio: wurbano.com/portfolio
